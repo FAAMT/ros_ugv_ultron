@@ -1,3 +1,10 @@
+# ULTRON
+
+**A ground robot I built: ROS on a Raspberry Pi 3B+, with a camera, a lidar and mecanum wheels.**
+
+You can drive it from a workstation, see through its camera, and have it map a room with its lidar.
+The [project wiki](https://github.com/FAAMT/ros_ugv_ultron/wiki) covers the chassis, the wiring and each feature.
+
 <div class = "outside-container" align="center">
   <a class = "overlay" href = "#div"></a>
   <div class = "text-box">
